@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-### `users`
+## `users`
 
 column name | data type | details
 ----------- | --------- | -------
@@ -15,3 +15,25 @@ column name | data type | details
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+
+## `posts`
+
+column name | data type | details
+----------- | --------- | -------
+`id` | integer | not null, primary key
+`title` | string | not null
+`details` | string | null
+`user_id` | integer | not null, foreign key
+`image_url` | string | not null
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+## `likes`
+
+column name | data type | details
+----------- | --------- | -------
+`id` | integer | not null primary key
+`user_id` | integer | not null foreign key
+`post_id` | integer | not null foreign key
+
+* index on [:title , :user_id], unique: true
