@@ -31,6 +31,16 @@ column name | data type | details
 * index on `[:title , :user_id], unique: true`
 * `user_id` references `users`
 
+## `follows`
+
+column name | data type | details
+----------- | --------- | -------
+`id` | integer | not null, primary key
+`user_id`| integer | not null, foreign key
+`following_id` | integer | not null, foreign key
+
+* index on `[:user_id, :following_id], unique: true
+
 ## `likes`
 
 column name | data type | details
