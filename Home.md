@@ -1,4 +1,4 @@
-Welcome to the pxClone wiki!
+# pxClone Design Documents
 
 * [MVP List](https://github.com/yunasty/pxClone/wiki/MVP-List)
 * [Schema](https://github.com/yunasty/pxClone/wiki/schema)
