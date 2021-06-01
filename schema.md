@@ -50,3 +50,5 @@ column name | data type | details
 `post_id` | integer | not null foreign key
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+
+* index on `[:chirp_id, :user_id], unique: true`
