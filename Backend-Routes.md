@@ -8,6 +8,7 @@
 ### `users`
 * `GET /api/users`-returns the user information for displayed posts
 * `POST /api/users`-sign up
+* `GET /api/users/:id`-get a specified user
 
 ### `session`
 * `POST /api/session/`-log in
