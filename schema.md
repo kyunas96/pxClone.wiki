@@ -39,7 +39,7 @@ column name | data type | details
 `user_id`| integer | not null, foreign key
 `following_id` | integer | not null, foreign key
 
-* index on `[:user_id, :following_id], unique: true
+* index on `[:user_id, :following_id], unique: true`
 
 ## `likes`
 
