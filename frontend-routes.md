@@ -1,2 +1,17 @@
 * `/`
   * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/feed`
+  * `PostsIndex
+    * `PostIndexItem`
+* `/users/:userId`
+  * `ProfileComponent
+  * `ChirpIndex`
+    * `ChirpIndexItem`
+* `/posts/new`
+  * `postForm`
+* `/posts/:postId/edit`
+  * `ChirpForm`
