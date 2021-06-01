@@ -28,6 +28,9 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
+* index on `[:title , :user_id], unique: true`
+* `user_id` references `users`
+
 ## `likes`
 
 column name | data type | details
@@ -35,5 +38,3 @@ column name | data type | details
 `id` | integer | not null primary key
 `user_id` | integer | not null foreign key
 `post_id` | integer | not null foreign key
-
-* index on [:title , :user_id], unique: true
