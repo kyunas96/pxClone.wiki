@@ -5,10 +5,10 @@
 * `/signup`
   * `SessionForm`
 * `/feed`
-  * `PostsIndex
+  * `PostsIndex`
     * `PostIndexItem`
 * `/users/:userId`
-  * `ProfileComponent
+  * `ProfileComponent`
   * `ChirpIndex`
     * `ChirpIndexItem`
 * `/posts/new`
