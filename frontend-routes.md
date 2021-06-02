@@ -8,7 +8,7 @@
   * `PostsIndex`
     * `PostIndexItem`
 * `/users/:userId`
-  * `UserProfileComponent`
+  * `UserProfile`
   * `PostIndex`
     * `PostIndexItem`
 * `/posts/new`
