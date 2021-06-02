@@ -8,10 +8,10 @@
   * `PostsIndex`
     * `PostIndexItem`
 * `/users/:userId`
-  * `ProfileComponent`
-  * `ChirpIndex`
-    * `ChirpIndexItem`
+  * `UserProfileComponent`
+  * `PostIndex`
+    * `PostIndexItem`
 * `/posts/new`
-  * `postForm`
+  * `PostForm`
 * `/posts/:postId/edit`
-  * `ChirpForm`
+  * `PostForm`
