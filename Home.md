@@ -1,4 +1,8 @@
 Welcome to the pxClone wiki!
+
+
+[Live DEMO](https://pxclone.herokuapp.com)
+
 # pxClone Design Documents
 
 * [MVP List](https://github.com/yunasty/pxClone/wiki/MVP-List)
